@@ -1,174 +1,174 @@
 [[LLVMGPU]]
 arch = "aarch64"
-git-tree-sha1 = "3802ed17462298459677e9d531ffb180693b0f6a"
+git-tree-sha1 = "99511a29765e677ea72e44d42396b0de2d522d04"
 os = "macos"
 
     [[LLVMGPU.download]]
-    sha256 = "9bf577a3c130bf61e50e075873904c17c0cd740de7022d8b642ab888d5be2961"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "cd3207261c196accb76438021c503c61095653519373d235fbd0071398ba32c9"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.aarch64-apple-darwin.tar.gz"
 [[LLVMGPU]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b195c71252dc56c5590f1b4b29c4fca663b718ce"
+git-tree-sha1 = "12e236e30a30eb2605f8fe0441d592d734b3376d"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "397c1fe04c037ec4e04cb1729efcc8bcf8f44bb750247f454e6f59d4dfb85b71"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "e3eb86cd676b48ab1cfa18413c628d823e28fab5a0f291f552c03b92a1bdd1bb"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4bc72a5f920ee3da85cf5122bf1a03099992c449"
+git-tree-sha1 = "967f06402fb87b0437eea2d4af0716baaf12535b"
 libc = "musl"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "1a7c048617af109181fb28b710f17b260735d497deb2459c318dd7398511f56c"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "9628aae3cbc652e39eac4a8bb0984bf71898e6caad4f13d2dbeddc8a6ff68e32"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.aarch64-linux-musl-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "aarch64"
-git-tree-sha1 = "88b4a0546cc6cbea8ec84d5490cfc7111175d3a1"
+git-tree-sha1 = "5cf5961ddb977aae0cd4856abc5a09805e359c27"
 os = "freebsd"
 
     [[LLVMGPU.download]]
-    sha256 = "d8bc817397c891642e42c83b3e8317ccff43548240348e5e69fba81a1a033696"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "9b6e2f362854294da2c22872df47c09ac862a86c57cfa491e195fcc115c1e39e"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.aarch64-unknown-freebsd.tar.gz"
 [[LLVMGPU]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "234c87f768d9970070cadc415c2ddfedf1895f78"
+git-tree-sha1 = "d7cccebd3251ff293e534f9016830ad56fced53c"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "4848e84b4040c6fd2815b07ad820a4b1bf7ef291258d46f5f858fafe68898cb3"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "897298d56292ee2689a8f30fad034bf9a1f1018c92ddde87b0e105a885359ad1"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "688e7576041d7d5243290c932db108e2ecddb1f2"
+git-tree-sha1 = "330ec7fa7f9764ad78b94b70546e37e30509bfd3"
 libc = "musl"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "4b97b6216b1c1dfe1bf2a74e0533a12a8a2c22693c367f81fcca14da1fc3225c"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "2d61995e024ad66ef1c38ecef540699c66ea35735363f626908dfcbe44e4f12a"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4431b802076041eba6c0345910cdfe54240b7b7c"
+git-tree-sha1 = "278e04f9727308a8d65094346cab9bddd08ee0fb"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "677d72ba34e02b64bd00bf77f47b37617d1d802a24422a026f5800b7ef4c6194"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "a08344d959a8c477f18c8ca8b25b619adc9126c6c02da3c5d2022600ba7ac0e0"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3436aa1fc57371a8bb2b769a0e24a5e9436aed9b"
+git-tree-sha1 = "9e3c4232725a49de162e1223b27d0cf63752b006"
 libc = "musl"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "c3de84897f2fb6bcb74f10049c206b498f7765096abf6eb7c1f8568ecf641652"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "34b9045801fe9ca8ea90298f2eba31157e99d84fa986a57979f229d3dedd594c"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8142b234c645926a6e6587b4a143e2afec42342e"
+git-tree-sha1 = "bd1ea16a6e8d4cf16d6c15021384f009926e626e"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "654101c8dbf6e6fc47fc96985fdd696885bef3c800e3e246a40e15353f6a0927"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "0840f046ca36a6ba5a2c0e1836b6d96a36c37ffe87185e333370b1d3ab49ea9e"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.i686-linux-gnu-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d9ee2b6e7034a1fcebbbb5bc796f90dce908d52f"
+git-tree-sha1 = "dc2803e658973dd3c9c4fe6ff2d66754930de223"
 libc = "musl"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "4e5bd83139e7c927bd70a5c7e146d6fe0e7c47151d3ad8b574ab4006acd80067"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "1a9cf284c9e0c311bd2db8e5616dadbfb0a3d9e9b6338733df9f5a4375d1efd4"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.i686-linux-musl-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "01c768cb38eef381e938168041aab9a5f9a5c9ce"
+git-tree-sha1 = "a8e9524365a120995f9a4d823416e3bc4db5b413"
 os = "windows"
 
     [[LLVMGPU.download]]
-    sha256 = "e67f938a360c47ee965d0ff6dc6b22ee945e7f2cffaeb2caeb52c7bed035c079"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "dd50b7431288ce192002c5b0ec6f854269b98ec0f0de9ca8d65696280bfdbbf8"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.i686-w64-mingw32-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "08d6ececa481dc3627280a90f33ef7282ef5c356"
+git-tree-sha1 = "0b58999b275405e3c7d6eb99503afa5da431afca"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "9905e424acbe34e3729b47309f594320e09015bf5713fd50ca41e4236bee603b"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "6ad37a2525597bf5a98ddf449afeeb409f0deab7e370ca2984e29869718e1386"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e9650dadcb408573a495950bb6adbd28669012f"
+git-tree-sha1 = "6c9f28a42c2aee99a7dd9c5003a36c1c331c6d9d"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "6587e3ebe0ba1bf6f9c49dddc8d080383108ed74fc735ee79f6d78bd700926fa"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "3b519e17384712570af5de04f3232b3036f069affdf3230a6120118afea71489"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "x86_64"
-git-tree-sha1 = "e9f7245d99d4c81a9b7cd427af4fb2f21e68ce87"
+git-tree-sha1 = "5e2481110d8513807c8d7e31dcac466d9efb3617"
 os = "macos"
 
     [[LLVMGPU.download]]
-    sha256 = "8ba4d1c46adbb537367ea01f1c41cc54c9bb0b0cc4716409e3702fdd3b28ae05"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "70bab96c4ad0ebe4f62c57450bad3021a806c7c2a7b042c2f29fc6195c1a867d"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.x86_64-apple-darwin.tar.gz"
 [[LLVMGPU]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "478827517cace6b77de28c9880372f6b190965cb"
+git-tree-sha1 = "6483c073d8e335ac520f27e46c35558bd78086dc"
 libc = "glibc"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "cd833998064eeaa8d35038359a4e104f7d655ea7e53db17d2775ea714e040b71"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "d6fb4cf5bde486264df9ef5371a826ec15f34925bb355784ae2137802041a7f2"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "94272c23c1adba5824ec1949b1fdbbb518b9c970"
+git-tree-sha1 = "98387e13e10c193cc5745c6af6003586e6d3880e"
 libc = "musl"
 os = "linux"
 
     [[LLVMGPU.download]]
-    sha256 = "59e88719dd2824221769b77a55f0b8fa1f9f157dba754d283a4adb77fb7b22be"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "24629127cecd95ab5d3dd0378e8f99fdf60fffa05597eae75040d90b0f847423"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.x86_64-linux-musl-cxx11.tar.gz"
 [[LLVMGPU]]
 arch = "x86_64"
-git-tree-sha1 = "6b0b93a3e3741ff35f844368809057f28d81227f"
+git-tree-sha1 = "bc5bc6a662fd1a263022d69f1bbc0d5d057313b6"
 os = "freebsd"
 
     [[LLVMGPU.download]]
-    sha256 = "2742d0eef606a3f2c754b43e9891ecd39987bc7439160ade0e57fc75aa808b18"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "6db7e9750a294173a358045a6ca6a07c64b949ebe7a07a6b7e0d9c7cb84281e0"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.x86_64-unknown-freebsd.tar.gz"
 [[LLVMGPU]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "11f71a8b98f97f9c99fc544a39e0144a406b5291"
+git-tree-sha1 = "252c8813e699e7e317374d5ea65007983208e154"
 os = "windows"
 
     [[LLVMGPU.download]]
-    sha256 = "a688f763fcac4554ec04fccce3951b1e908890bb82ac1751a02a1d42297b0884"
-    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.5.0+1/LLVMGPU.v1.5.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "6746ea9fb1018796cf882fd6e3103bac2d48bf844589264853c3f1f2f863ccfb"
+    url = "https://github.com/JuliaBinaryWrappers/LLVMGPU_jll.jl/releases/download/LLVMGPU-v1.6.0+0/LLVMGPU.v1.6.0.x86_64-w64-mingw32-cxx11.tar.gz"
